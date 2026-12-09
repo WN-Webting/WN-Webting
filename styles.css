@@ -1191,3 +1191,12 @@ header.nav{
 /* „MACHEN." und die Buttons je 0,5 cm höher */
 .page-hero--plain h1 .h1-rest + .h1-right{ position:relative; top:-19px; }
 .page-hero--plain .hero-actions{ top:19px; }
+/* „Kunden": kräftigere Schnörkelschrift (Pacifico) */
+.page-hero--plain h1 .h1-script{ font-family:"Pacifico","Mrs Saint Delafield",cursive; font-weight:400; font-size:.9em; line-height:1; transform:translateY(14px) rotate(-5deg); }
+/* „Kunden" zurück in Mrs Saint Delafield; die übrige Überschrift in kräftigerer Schrift (Archivo ExtraBold) */
+.page-hero--plain h1 .h1-script{ font-family:"Mrs Saint Delafield","Dancing Script",cursive; font-weight:400; font-size:1.5em; line-height:.8; transform:translateY(19px) rotate(-5deg); }
+.page-hero.page-hero--plain h1, .page-hero--plain h1 .h1-big, .page-hero--plain h1 .h1-right, .page-hero--plain h1 .h1-rest{ font-family:"Archivo","Space Grotesk",system-ui,sans-serif; font-weight:800; letter-spacing:-.035em; }
+/* Website-Management: „← Alle Leistungen" und „Leistung" entfernt, Überschrift rückt nach oben */
+.page-hero--plain .back-link, .page-hero--plain .eyebrow{ display:none !important; }
+.page-hero.page-hero--plain:has(.back-link[href$="#leistungen"]){ padding-top:6px; }
+.page-hero.page-hero--plain:has(.back-link[href$="#leistungen"]) h1{ margin-top:0; }
