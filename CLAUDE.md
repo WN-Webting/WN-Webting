@@ -9,15 +9,18 @@ eigenen Claude. Diese Datei gilt für beide.
 
 ## Arbeitsweise mit Git
 - **`main` ist live.** GitHub Pages veröffentlicht direkt aus `main`
-  (https://wn-webting.github.io/WN-Webting/). Nie direkt auf `main` pushen.
-- Vor jeder Aufgabe: `git checkout main && git pull`, dann einen Branch
-  anlegen: `<name>/<kurzbeschreibung>`, z. B. `christian/kontaktformular`.
-- Am Ende committen, pushen und einen Pull Request öffnen. Der andere
-  schaut drüber und mergt.
-- Kleine PRs, eine Sache pro PR. Lange offene Branches vermeiden, sonst
-  gibt es Konflikte.
+  (https://wn-webting.github.io/WN-Webting/).
+- Vor jeder Aufgabe: `git checkout main && git pull`.
+- Committen und pushen nur, wenn Elias oder Christian „push“ sagt.
+- Bei „push“ direkt auf `main`, ohne Branch und Pull Request:
+  1. Änderungen committen.
+  2. `git pull --rebase`, um die Änderungen des anderen zu holen.
+  3. Bei Konflikten nichts überschreiben, sondern nachfragen.
+  4. Wurde etwas geholt, kurz sagen, was, und prüfen, ob die Seite noch
+     passt.
+  5. `git push`. Niemals mit `--force`.
 - Vorher absprechen, wer welche Seite anfasst. `styles.css` teilen sich alle
-  Seiten – Änderungen dort im PR kurz erwähnen.
+  Seiten.
 
 ## Aufbau
 - Reine statische Website: HTML, CSS, Vanilla-JS. Kein Build, kein npm,
