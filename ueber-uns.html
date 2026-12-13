@@ -15,10 +15,10 @@
 <meta property="og:locale" content="de_DE" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Mrs+Saint+Delafield&family=Archivo:wght@800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="about">
 
 <header class="nav">
   <div class="wrap">
@@ -40,94 +40,89 @@
   </div>
 </header>
 
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <div class="wrap">
-    <a href="index.html" class="back-link"><span aria-hidden="true">&larr;</span> Zur Startseite</a>
-    <span class="eyebrow">Über uns</span>
-    <h1>Persönlich, klar und auf Ergebnisse ausgelegt.</h1>
-    <p class="lead">WN-Webting betreut Websites und entwickelt individuelle Web-Apps für Unternehmen, die online mehr Anfragen gewinnen wollen. Du hast einen festen Ansprechpartner, von der ersten Idee bis zum Livegang.</p>
-    <div class="hero-actions">
-      <a href="index.html#kontakt" class="btn btn-primary" data-magnetic>Kostenloses Erstgespräch <span class="btn-arrow">&rarr;</span></a>
-      <a href="index.html#leistungen" class="btn btn-ghost">Unsere Leistungen</a>
+<!-- HERO -->
+<section class="ab-hero">
+  <div class="wrap ab-hero-grid">
+    <div>
+      <h1>Persönlich, klar, auf <span class="ab-script">Ergebnisse</span> ausgelegt.</h1>
+      <p class="ab-lead">Websites und Web-Apps mit einem festen Ansprechpartner, von der ersten Idee bis zum Livegang.</p>
+      <div class="hero-actions">
+        <a href="index.html#kontakt" class="btn btn-primary" data-magnetic>Kostenloses Erstgespräch <span class="btn-arrow">&rarr;</span></a>
+        <a href="index.html#leistungen" class="btn btn-ghost">Unsere Leistungen</a>
+      </div>
+    </div>
+    <div class="ab-collage" aria-hidden="true">
+      <img class="ab-shot ab-shot--1" src="assets/images/service-website.jpg" alt="" />
+      <img class="ab-shot ab-shot--2" src="assets/images/service-web-app.webp" alt="" />
+      <span class="ab-sticker">Direkt.<br />Ohne Umwege.</span>
     </div>
   </div>
 </section>
 
 <!-- WER DAHINTERSTEHT -->
-<section>
-  <div class="wrap">
-    <div class="detail-grid">
-      <div class="reveal">
-        <span class="eyebrow">Wer dahintersteht</span>
-        <h2 style="margin-top:1rem;font-size:clamp(2rem,4vw,3rem);">Ein Ansprechpartner statt Zwischenstationen.</h2>
+<section class="ab-person">
+  <div class="wrap ab-person-grid">
+    <div class="ab-card reveal">
+      <span class="ab-avatar" aria-hidden="true">EW</span>
+      <h3>Elias Maximilian Walker</h3>
+      <p>Führt WN-Webting (in Gründung)</p>
+    </div>
+    <div class="reveal">
+      <h2>Ein Ansprechpartner statt Zwischenstationen.</h2>
+      <div class="ab-route ab-route--old">
+        <b>Mit Zwischenstationen</b>
+        <ol><li>Du</li><li>Vertrieb</li><li>Projektleitung</li><li>Umsetzung</li></ol>
       </div>
-      <div class="reveal">
-        <p style="color:var(--muted);font-size:1.08rem;">WN-Webting (in Gründung) wird von Elias Maximilian Walker geführt. Bei uns sprichst du direkt mit der Person, die dein Projekt auch umsetzt. Das hält die Wege kurz und sorgt dafür, dass nichts auf dem Weg verloren geht.</p>
-        <p style="color:var(--muted);font-size:1.08rem;margin-top:1rem;">Wir bieten bewusst zwei Leistungen an und machen diese gründlich: Website-Management für Unternehmen, deren Website aktuell und erfolgreich bleiben soll, und Web-App-Entwicklung für alles, was mehr kann als eine Website.</p>
+      <div class="ab-route ab-route--us">
+        <b>Bei uns</b>
+        <ol><li>Du</li><li>Umsetzung</li></ol>
       </div>
+      <p class="ab-note">Du sprichst direkt mit der Person, die dein Projekt auch umsetzt.</p>
     </div>
   </div>
 </section>
 
-<!-- WERTE (left headline + 2x2 cards) -->
-<section id="werte">
+<!-- WERTE -->
+<section class="ab-values" id="werte">
   <div class="wrap">
-    <div class="values-layout">
-      <div class="values-head reveal">
-        <h2>Wir schaffen, was andere nicht schaffen.</h2>
-        <p>Eine erfolgreiche Zusammenarbeit basiert auf Vertrauen, klarer Kommunikation und nachvollziehbaren Ergebnissen. Diese Werte bilden die Grundlage unserer Arbeit.</p>
+    <h2 class="reveal">Wir schaffen, was andere nicht schaffen.</h2>
+    <div class="ab-value-grid">
+      <div class="ab-value reveal">
+        <span class="ab-value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg></span>
+        <h3>Zielorientierung</h3>
+        <p>Jede Maßnahme hat ein klares Ziel: mehr Anfragen.</p>
       </div>
-      <div class="values-grid">
-        <div class="value-card reveal">
-          <div class="icon-tile" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".5"/></svg>
-          </div>
-          <h3>Zielorientierung</h3>
-          <p>Jede Maßnahme verfolgt ein klares Ziel: mehr Sichtbarkeit, mehr Anfragen und nachhaltiges Wachstum für dein Unternehmen.</p>
-        </div>
-        <div class="value-card reveal">
-          <div class="icon-tile" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5h5"/></svg>
-          </div>
-          <h3>Transparenz</h3>
-          <p>Offene Kommunikation und nachvollziehbare Ergebnisse. Du weißt jederzeit, welche Maßnahmen umgesetzt werden und welche Ergebnisse erzielt werden.</p>
-        </div>
-        <div class="value-card reveal">
-          <div class="icon-tile" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M5 15l5-5 4 3 5-7"/></svg>
-          </div>
-          <h3>Kontinuierliche Weiterentwicklung</h3>
-          <p>Eine Website oder App ist kein einmaliges Projekt. Durch regelmäßige Pflege und Weiterentwicklung bleibt sie aktuell, sicher und leistungsfähig.</p>
-        </div>
-        <div class="value-card reveal">
-          <div class="icon-tile" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-3 6.9-7 8-4-1.1-7-3.8-7-8V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
-          </div>
-          <h3>Persönliche Betreuung</h3>
-          <p>Direkter Ansprechpartner, schnelle Kommunikation und individuelle Lösungen statt standardisierter Massenabfertigung.</p>
-        </div>
+      <div class="ab-value reveal">
+        <span class="ab-value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg></span>
+        <h3>Transparenz</h3>
+        <p>Du weißt jederzeit, was passiert und was es bringt.</p>
+      </div>
+      <div class="ab-value reveal">
+        <span class="ab-value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l5-5 4 3 5-7"/></svg></span>
+        <h3>Weiterentwicklung</h3>
+        <p>Deine Seite bleibt gepflegt, sicher und aktuell.</p>
+      </div>
+      <div class="ab-value reveal">
+        <span class="ab-value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+        <h3>Persönliche Betreuung</h3>
+        <p>Direkter Draht statt Warteschleife.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- LEISTUNGEN KURZ -->
-<section>
+<section class="ab-services">
   <div class="wrap">
-    <div class="sec-head reveal" style="margin-bottom:40px;">
-      <h2>Womit wir dir helfen.</h2>
-    </div>
-    <div class="feature-grid" style="grid-template-columns:repeat(2,1fr);">
-      <a href="website-management.html" class="feature-card reveal" style="display:block;">
-        <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/><path d="M8 21h8"/></svg></div>
-        <h3>Website-Management</h3>
-        <p>Wir halten deine Website aktuell, übersichtlich und auf Anfragen ausgelegt. Mehr erfahren &rarr;</p>
+    <h2 class="reveal">Womit wir dir helfen.</h2>
+    <div class="ab-service-grid">
+      <a href="website-management.html" class="ab-service reveal">
+        <img src="assets/images/service-website.jpg" alt="" loading="lazy" />
+        <span><b>Website-Management</b><i aria-hidden="true">&rarr;</i></span>
       </a>
-      <a href="web-app-entwicklung.html" class="feature-card reveal" style="display:block;">
-        <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18L18 6"/><path d="M9 6h9v9"/></svg></div>
-        <h3>Web-App-Entwicklung</h3>
-        <p>Wir entwickeln individuelle Web-Anwendungen, die zu deinem Ablauf passen. Mehr erfahren &rarr;</p>
+      <a href="web-app-entwicklung.html" class="ab-service reveal">
+        <img src="assets/images/service-web-app.webp" alt="" loading="lazy" />
+        <span><b>Web-App-Entwicklung</b><i aria-hidden="true">&rarr;</i></span>
       </a>
     </div>
   </div>
