@@ -1266,3 +1266,9 @@ body.about .ab-values{ background:var(--accent); color:var(--bg); }
   .ab-sticker{ width:108px; height:108px; font-size:.8rem; }
 }
 @media (prefers-reduced-motion:reduce){ .ab-sticker{ animation:none; } .ab-service img{ transition:none; } }
+
+/* Leistungsseiten: gleicher Abstand Menü→Überschrift und Buttons→nächster Abschnitt (je ca. 56px) */
+@media (min-width:861px){
+  .page-hero.page-hero--plain h1{ position:relative; top:37px; }
+  .page-hero.page-hero--plain .hero-actions{ top:56px; }
+}
