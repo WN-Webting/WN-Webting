@@ -1275,3 +1275,9 @@ body.about .ab-values{ background:var(--accent); color:var(--bg); }
 
 /* Schnörkelschrift etwas kräftiger (die Schrift gibt es nur in einer Stärke, daher eine feine Kontur) */
 .page-hero--plain h1 .h1-script, .ab-script{ -webkit-text-stroke:.012em currentColor; }
+
+/* Bildnachweise */
+.credit-list li{ margin-bottom:18px; }
+.credit-list a, .credit-list code{ overflow-wrap:anywhere; }
+.credit-list a{ text-decoration:underline; }
+.credit-list .credit-meta{ margin-top:4px; font-size:.88rem; opacity:.8; }
