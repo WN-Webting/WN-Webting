@@ -1281,3 +1281,15 @@ body.about .ab-values{ background:var(--accent); color:var(--bg); }
 .credit-list a, .credit-list code{ overflow-wrap:anywhere; }
 .credit-list a{ text-decoration:underline; }
 .credit-list .credit-meta{ margin-top:4px; font-size:.88rem; opacity:.8; }
+
+/* Großansicht der Bilder (lightbox.js) */
+.zoomable{ cursor:zoom-in; }
+.lightbox{ width:100%; height:100%; max-width:100%; max-height:100%; margin:0; padding:16px; border:0; background:rgba(20,19,12,.92); cursor:zoom-out; }
+.lightbox[open]{ display:grid; place-items:center; }
+.lightbox::backdrop{ background:transparent; }
+.lightbox img{ width:min(100%, 1536px, calc((100dvh - 32px) * 1.5)); height:auto; border-radius:var(--radius-sm); }
+.lightbox-close{ position:fixed; top:14px; right:14px; width:46px; height:46px; border:0; border-radius:50%; background:var(--bg); color:var(--accent); font-size:1.8rem; line-height:1; cursor:pointer; }
+.lightbox-open{ overflow:hidden; }
+
+/* Leistungsbilder: eng auf den Laptop zugeschnitten (3:2) */
+#leistungen .service-media, .ab-shot{ aspect-ratio:3/2; }

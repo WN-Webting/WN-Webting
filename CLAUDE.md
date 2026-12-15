@@ -31,7 +31,8 @@ eigenen Claude. Diese Datei gilt für beide.
   Abstände und Radien als Variablen in `:root` verwenden, keine neuen
   Einzelwerte erfinden.
 - Skripte: `app.js` (alle Seiten: Einblenden, Buttons, Kontaktformular),
-  `hero-typing.js` und `ribbon.js` (nur Startseite).
+  `hero-typing.js` und `ribbon.js` (nur Startseite), `lightbox.js` (Großansicht
+  der Bilder, Startseite und Über uns).
 - Bilder liegen in `assets/images/`.
 - Das Kontaktformular sendet über Web3Forms.
 
