@@ -1296,3 +1296,53 @@ body.about .ab-values{ background:var(--accent); color:var(--bg); }
 
 /* Porträtfoto im Kreis (Über uns) */
 img.ab-avatar{ display:block; object-fit:cover; object-position:center 30%; }
+
+/* ---------- Handy: ruhiger, weniger voll ---------- */
+@media (max-width:860px){
+  /* Hero bleibt gleich hoch, auch wenn die Adressleiste ein- und ausfährt (sonst springt das Band) */
+  .hero{ height:calc(100svh + 70px); }
+
+  /* Abstände zwischen den Abschnitten kleiner */
+  section:not(.hero){ padding:56px 0; }
+  #leistungen{ padding-top:56px; }
+  .sec-head{ margin:-8px -8px 24px; }
+  .sec-head h2{ font-size:1.75rem; margin-top:.7rem; }
+
+  /* Leistungen: ohne graue Texte */
+  #leistungen .sec-head p, #leistungen .service-card p{ display:none; }
+  #leistungen .services-grid--two{ gap:34px; row-gap:34px; }
+  #leistungen .service-media{ margin-bottom:16px; }
+  .service-card h3{ font-size:1.4rem; margin-bottom:0; }
+  .service-card .btn{ margin-top:14px; }
+
+  /* Rahmen-Schimmer steht still */
+  .pstep::before, .value-card::before, .feature-card::before, .results .metrics::before, .cta-inner::before,
+  #leistungen .service-media::after{ animation:none; background-position:30% 50%; }
+
+  /* Kostenlos / Monatlich / …: leichte Liste statt großem Kasten */
+  section.results{ padding:8px 0 24px; }
+  .results .metrics{
+    display:grid; grid-template-columns:1fr 1fr; gap:22px 20px; padding:0;
+    background:none; border:0; border-radius:0; box-shadow:none;
+    -webkit-backdrop-filter:none; backdrop-filter:none;
+  }
+  .results .metrics::before{ display:none; }
+  .results .metrics .metric{
+    align-items:flex-start; text-align:left; padding:14px 0 0; background:none;
+    border:0; border-top:1px solid rgba(71,67,41,.22);
+  }
+  .results .metrics .metric b{ font-size:1.2rem; letter-spacing:-.02em; }
+  .results .metrics .metric b::after{ display:none; }
+  .results .metrics .metric span{ font-size:.85rem; margin-top:.3rem; }
+
+  /* Zusammenarbeit: kleine Karten ohne Text, Pins und gestrichelte Linie wie am Computer */
+  .steps-anim #vorgehen .sec-head p{ display:none; }
+  .steps-anim #vorgehen .process-grid{ gap:30px; margin-top:20px; }
+  .steps-anim #vorgehen .pstep{
+    display:flex; flex-direction:column; align-items:center; text-align:center; gap:6px;
+    width:112px; padding:12px 8px; border-radius:16px;
+  }
+  .steps-anim #vorgehen .pstep-n, .steps-anim #vorgehen .pstep p{ display:none; }
+  .steps-anim #vorgehen .pstep .icon-tile{ width:34px; height:34px; margin:0; }
+  .steps-anim #vorgehen .pstep h3{ font-size:.95rem; }
+}

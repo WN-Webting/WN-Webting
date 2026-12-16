@@ -188,8 +188,8 @@
 
     /* Schritte neben dem Band, nummerierte Pins auf dem Band + Verbindung zur Karte */
     var stepMarks = [];
-    if(line1 && !narrow){
-      var gr = grid.getBoundingClientRect(), gl = gr.left, gw = gr.width, GAP = 26, prevRight = false;
+    if(line1){
+      var gr = grid.getBoundingClientRect(), gl = gr.left, gw = gr.width, GAP = narrow ? 14 : 26, prevRight = false;
       var atY = function(y){ var best = 0, bd = 1e9, q; for(q=0;q<line1.length;q++){ var dd = Math.abs(line1[q].y - y); if(dd < bd){ bd = dd; best = q; } } return {x:line1[best].x, y:line1[best].y, i:best}; };
       var span = function(y0_, y1_){ var l = 1e9, h = -1e9, q; for(q=0;q<line1.length;q++){ if(line1[q].y >= y0_ && line1[q].y <= y1_){ l = Math.min(l, line1[q].x - halfs1[q]); h = Math.max(h, line1[q].x + halfs1[q]); } } return {lo:l, hi:h}; };
       stepEls.forEach(function(st,n){
