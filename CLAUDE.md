@@ -34,6 +34,7 @@ eigenen Claude. Diese Datei gilt für beide.
   `hero-typing.js` und `ribbon.js` (nur Startseite), `lightbox.js` (Großansicht
   der Bilder, Startseite und Über uns).
 - Bilder liegen in `assets/images/`.
+- Browser (vor allem am Handy) speichern CSS und JS zwischen. Wer `styles.css` oder ein Skript ändert, zählt die Version `?v=…` in allen HTML-Dateien hoch (z. B. `sed -i '' 's/v=20261216/v=NEUESDATUM/g' *.html`), sonst sieht man Änderungen verspätet.
 - Das Kontaktformular sendet über Web3Forms.
 
 ## Qualität
