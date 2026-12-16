@@ -1346,3 +1346,12 @@ img.ab-avatar{ display:block; object-fit:cover; object-position:center 30%; }
   .steps-anim #vorgehen .pstep .icon-tile{ width:34px; height:34px; margin:0; }
   .steps-anim #vorgehen .pstep h3{ font-size:.95rem; }
 }
+
+/* Leistungsbilder ohne pinken Rand und ohne pinkes Leuchten (alle Bildschirmgrößen) */
+#leistungen .service-media::after{ display:none; }
+#leistungen .service-media,
+#leistungen .service-card:hover .service-media{ box-shadow:0 14px 36px rgba(71,67,41,.12); }
+
+/* Leichter Schatten um die Leistungsbilder */
+#leistungen .service-media,
+#leistungen .service-card:hover .service-media{ box-shadow:0 12px 30px rgba(71,67,41,.18), 0 2px 6px rgba(71,67,41,.08); }
