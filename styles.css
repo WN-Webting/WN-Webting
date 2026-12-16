@@ -1293,3 +1293,6 @@ body.about .ab-values{ background:var(--accent); color:var(--bg); }
 
 /* Leistungsbilder: eng auf den Laptop zugeschnitten (3:2) */
 #leistungen .service-media, .ab-shot{ aspect-ratio:3/2; }
+
+/* Porträtfoto im Kreis (Über uns) */
+img.ab-avatar{ display:block; object-fit:cover; object-position:center 30%; }
