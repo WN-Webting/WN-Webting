@@ -1356,8 +1356,8 @@ img.ab-avatar{ display:block; object-fit:cover; object-position:center 30%; }
 #leistungen .service-media,
 #leistungen .service-card:hover .service-media{ box-shadow:0 12px 30px rgba(71,67,41,.18), 0 2px 6px rgba(71,67,41,.08); }
 
-/* Handy: Menüzeile bleibt oben stehen. Sticky wird auf dem iPhone durch overflow-x:hidden am body ausgehebelt, daher fest positioniert */
+/* Handy: Menüzeile steht nur ganz oben auf der Seite und scrollt mit weg (kein Mitlaufen) */
 @media (max-width:860px){
-  header.nav{ position:fixed; top:0; left:0; right:0; }
+  header.nav{ position:absolute; top:0; left:0; right:0; }
   body{ padding-top:70px; }
 }
