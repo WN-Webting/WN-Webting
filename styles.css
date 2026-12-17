@@ -1361,3 +1361,16 @@ img.ab-avatar{ display:block; object-fit:cover; object-position:center 30%; }
   header.nav{ position:absolute; top:0; left:0; right:0; }
   body{ padding-top:70px; }
 }
+
+/* Kostenlos / Monatlich / …: ohne pinken Rand und pinkes Leuchten, mit leichtem Schatten */
+.results .metrics::before{ display:none; }
+.results .metrics{ border-color:rgba(71,67,41,.10); box-shadow:0 12px 30px rgba(71,67,41,.12), 0 2px 6px rgba(71,67,41,.06); }
+@media (max-width:860px){ .results .metrics{ box-shadow:none; border-color:transparent; } }
+
+/* Kein pinker Rand und kein pinkes Leuchten mehr an Kästen: überall leichter Schatten */
+.pstep::before, .value-card::before, .feature-card::before, .cta-inner::before, .results .metrics::before{ display:none; }
+.pstep, .value-card, .feature-card, .cta-inner{
+  border-color:rgba(71,67,41,.10);
+  box-shadow:0 12px 30px rgba(71,67,41,.12), 0 2px 6px rgba(71,67,41,.06);
+}
+.pstep:hover, .value-card:hover, .feature-card:hover{ box-shadow:0 16px 36px rgba(71,67,41,.16), 0 2px 6px rgba(71,67,41,.07); }
